@@ -50,13 +50,3 @@ proxies:
   type: vless
   udp: true
   uuid: 6495846c-991c-4e99-a555-da4f06599c4b
-- client-fingerprint: chrome
-  name: 🇭🇰HK_1|1.2MB/s
-  password: 0324fbc29561
-  port: 443
-  server: 5641sdds.df6h451rh.xin
-  servername: images.ctfassets.net
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  tls: true
-  type: anytls

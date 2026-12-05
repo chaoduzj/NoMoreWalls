@@ -90,9 +90,9 @@ proxies:
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_1|1.6MB/s
+  name: 意大利|@ripaojiedian
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
+  port: 19999
   server: 202.50.253.63
   type: ss
   udp: true
@@ -103,16 +103,3 @@ proxies:
   server: 202.50.253.18
   type: ss
   udp: true
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_1|4.6MB/s
-  network: tcp
-  port: '21583'
-  server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-  xudp: true

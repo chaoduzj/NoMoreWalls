@@ -1,10 +1,31 @@
 proxies:
+- auth: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  name: 🇺🇸US_1|2.2MB/s
+  obfs: salamander
+  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
+  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  port: 8443
+  server: 179.254.186.152
+  skip-cert-verify: true
+  sni: portal-702s5.tokmods.top
+  tls: false
+  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
   skip-cert-verify: true
   sni: vk.com
+  tls: false
+  type: hysteria2
+- name: 🇺🇸US-🚀@VPNine1
+  obfs: salamander
+  obfs-password: salamander
+  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  port: 8443
+  server: 179.254.186.152
+  skip-cert-verify: true
+  sni: portal-702s5.tokmods.top
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
@@ -81,15 +102,191 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- down: ''
-  fingerprint: ''
-  name: 🇺🇸US_1|4.0MB/s
-  obfs: ''
-  obfs-password: ''
-  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_2|2.8MB/s
+  network: xhttp
   port: 443
-  server: 84.32.54.215
-  skip-cert-verify: false
-  sni: hy-us-102-154.w-mebel.pro
-  type: hysteria2
-  up: ''
+  server: x2.c0-8.ccwu.cc
+  servername: x2.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  xhttp-opts:
+    host: x2.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_3|2.2MB/s
+  network: xhttp
+  port: 443
+  server: g8.c0-8.ccwu.cc
+  servername: g8.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  xhttp-opts:
+    host: g8.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_4|1.9MB/s
+  network: xhttp
+  port: 443
+  server: x5.c0-8.ccwu.cc
+  servername: x5.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  xhttp-opts:
+    host: x5.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇺🇸US_5|2.5MB/s
+  network: ws
+  port: 443
+  server: h2.20260721-72f1-4608-8e6d-621aa9dbfce2.ccwu.cc
+  servername: h2.20260721-72f1-4608-8e6d-621aa9dbfce2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  ws-opts:
+    headers:
+      Host: h2.20260721-72f1-4608-8e6d-621aa9dbfce2.ccwu.cc
+    path: /m8KeSXMiVCuEBVozMsGN766ZWk
+    v2ray-http-upgrade: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_6|1.2MB/s
+  network: tcp
+  port: '25037'
+  reality-opts:
+    public-key: m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw
+    short-id: '!!str c25cd373738c2b47'
+  server: portal-usa.peregrine-sub.net
+  servername: portal-usa.peregrine-sub.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  xudp: true
+- name: 🇺🇸US_7|3.3MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_8|1.0MB/s
+  password: ''
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 🇺🇸US_9|1.3MB/s
+  password: ''
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 🇺🇸US_10|1.0MB/s
+  port: 443
+  server: 149.34.248.65
+  skip-cert-verify: true
+  sni: 149.34.248.65
+  tls: true
+  type: http
+- fingerprint: ''
+  name: 🇺🇸US_11|1.4MB/s
+  password: 0324fbc29561
+  port: '443'
+  server: sdf65h46wr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: sdf65h46wr.df6h451rh.xin
+  type: anytls
+  udp: true
+  username: 0324fbc29561
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_12|1.1MB/s
+  network: xhttp
+  port: '443'
+  server: aaa.02o.ccwu.cc
+  servername: aaa.02o.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: aaa.02o.ccwu.cc
+    mode: auto
+    path: /BDKFvykLiPDbBzKme3BbUWOxeu2O
+  xudp: true
+- name: 🇺🇸US_13|3.0MB/s
+  password: 75bPoRcB
+  port: '62000'
+  server: 216.132.114.27
+  skip-cert-verify: true
+  type: socks5
+  username: JzufiJ62
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_14|1.2MB/s
+  password: dongtaiwang.com
+  port: 20022
+  server: 137.175.82.41
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+- name: 🇺🇸US_15|1.1MB/s
+  password: tta09q3b
+  port: '62000'
+  server: 23.230.200.136
+  skip-cert-verify: true
+  type: socks5
+  username: uqywawrz
+- name: 🇺🇸US_17|1.7MB/s
+  password: cdztz04dufg7
+  port: '44445'
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_a4759c99-zone-isp_proxy2-ip-46.203.89.69
+- name: 🇺🇸US_18|1.3MB/s
+  password: 8ad5eunh3y35
+  port: '44445'
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-178.171.49.16

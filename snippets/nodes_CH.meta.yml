@@ -1,1 +1,32 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  name: 🇨🇭CH_1|4.2MB/s
+  network: xhttp
+  port: '29004'
+  server: ch4.timingsupport.ir
+  servername: chtls.timingsupport.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9eb74f46-a4d2-4776-8298-35b6dbb218e4
+  xhttp-opts:
+    host: chtls.timingsupport.ir
+    mode: auto
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇨🇭CH_2|2.2MB/s
+  network: xhttp
+  port: '443'
+  reality-opts:
+    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
+    short-id: '!!str c898929c408fec52'
+  server: 153.56.229.45
+  servername: e3b2d8x.ch1.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  xhttp-opts:
+    path: /958588e311e6
+  xudp: true

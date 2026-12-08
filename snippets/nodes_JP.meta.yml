@@ -141,17 +141,3 @@ proxies:
     headers:
       Host: senflarelink-node-4ov84o.pages.dev
     path: '%2F'
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_1|1.1MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
-    short-id: '!!str a63367d06006b716'
-  server: 23.175.24.62
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f

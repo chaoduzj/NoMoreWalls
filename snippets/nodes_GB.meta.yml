@@ -22,3 +22,34 @@ proxies:
   tls: true
   type: http
   udp: true
+- encryption: mlkem768x25519plus.native.0rtt.LiAF7TBMB4ODfh3BchCzsFXcYv-Jb87Fshc5y_MnaTU
+  http-opts:
+    headers:
+      Host:
+      - render.com
+    path:
+    - /
+  name: 🇬🇧GB_2|3.5MB/s
+  network: http
+  port: '25565'
+  server: bulgaria.cdnwizardxray.com
+  type: vless
+  udp: true
+  uuid: 12baad66-cc16-463b-9d0e-068b85b0591e
+  xudp: true
+- name: 🇬🇧GB_3|1.4MB/s
+  password: x
+  port: '7149'
+  server: by-us-fmt-5-edge-7.bringyour.com
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 06H2VJUU1I4I0PPGGQSJHQD80TTRVJ4OREUVIFQBT64F4RERTBL1A805C8
+- name: 🇬🇧GB_4|2.1MB/s
+  password: e4b72b531a2d10900519
+  port: '443'
+  server: 206.189.118.214
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: testuser1

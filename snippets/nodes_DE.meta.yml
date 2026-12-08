@@ -1,5 +1,5 @@
 proxies:
-- name: 🇩🇪DE_2|1.1MB/s
+- name: 🇩🇪 德国|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: de004.fjolskylduoryggisverndar.com
@@ -7,7 +7,7 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇩🇪DE_4|3.2MB/s
+- name: 🇩🇪DE_1|2.4MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
@@ -20,53 +20,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_6|2.6MB/s
-  port: 443
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: '!!str 7a0120ca0e48b68d'
-  server: 212.17.225.65
-  servername: ger10.starmy.store
-  skip-cert-verify: false
-  sni: ger10.starmy.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 🇩🇪DE_8|1.9MB/s
-  password: ''
-  port: '443'
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇩🇪DE_9|1.9MB/s
-  password: ''
-  port: '8443'
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇩🇪DE_10|1.5MB/s
-  password: ''
-  port: '443'
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇩🇪DE_11|3.8MB/s
-  password: ''
-  port: '443'
-  server: 63.180.250.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
 - name: DE_speednode_0003
   password: None
   port: 443

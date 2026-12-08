@@ -1,5 +1,5 @@
 proxies:
-- name: 🇬🇧GB_2|1.2MB/s
+- name: 🇬🇧 英国|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: gb002.fjolskylduoryggisverndar.com
@@ -15,73 +15,6 @@ proxies:
   sni: gb011.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇬🇧GB_1|4.3MB/s
-  network: tcp
-  port: 4443
-  server: 57.129.131.200
-  tls: false
-  type: vless
-  udp: true
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-service-name: assets0949de8b9829
-  name: 🇬🇧GB_3|1.8MB/s
-  network: grpc
-  port: '443'
-  server: lond-1.turbo-tunnel.com
-  servername: lond-1.turbo-tunnel.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: afaa13a7-f578-4d29-9396-caf1cc7fe49b
-  xudp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇬🇧GB_4|2.1MB/s
-  network: ws
-  port: '443'
-  server: uk01a.anyco.vip
-  servername: uk01a.anyco.vip
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  ws-opts:
-    headers:
-      Host: www.bing.com
-    path: /ccLS/fsldse_192.m3u8
-  xudp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.Qj4JW1rSiOMfJjdlSX5r3uzv4Axf2DsLt5wP1YmSYhI
-  flow: xtls-rprx-vision
-  name: 🇬🇧GB_5|3.1MB/s
-  network: xhttp
-  port: '443'
-  server: holand.nexavps.ir
-  servername: holand.nexavps.ir.
-  tls: true
-  type: vless
-  udp: true
-  uuid: d4101f46-df60-4bcf-9e19-112639033fca
-  xhttp-opts:
-    host: holand.nexavps.ir.
-    mode: packet-up
-    path: /xh
-    reuse-settings:
-      c-max-reuse-times: '0'
-      h-max-request-times: 600-900
-      max-concurrency: 16-32
-      max-connections: '0'
-  xudp: true
 - name: GB_speednode_0008
   port: 443
   server: 212.102.63.31

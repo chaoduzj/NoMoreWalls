@@ -1,39 +1,8 @@
 proxies:
-- client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-service-name: sync.v1.RelayService
-  name: 🇸🇪SE_1|2.7MB/s
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
-    short-id: '!!str 1ffa7edc68cbee82'
-  server: 88.216.130.35
-  servername: store.shiftsforge.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
-  xudp: true
-- name: 🇸🇪SE_2|3.2MB/s
+- name: 🇸🇪SE_1|1.9MB/s
   port: 443
-  server: 149.50.216.65
+  server: 146.70.242.130
   skip-cert-verify: true
+  sni: 146.70.242.130
   tls: true
   type: http
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇸🇪SE_3|2.2MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: '!!str 5d790b096b251cd7'
-  server: 85.117.240.159
-  servername: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  xudp: true

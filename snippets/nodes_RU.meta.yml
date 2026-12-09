@@ -1,8 +1,1 @@
-proxies:
-- name: 🪔74@oneclickvpnkeys
-  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
-  port: 25443
-  server: hy2.u-xo.ru
-  sni: hy2.u-xo.ru
-  tls: false
-  type: hysteria2
+proxies: []

@@ -98,71 +98,19 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_1|3.6MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.63
-  type: ss
+- name: 香港|@ripaojiedian
+  network: tcp
+  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+  port: 27110
+  server: hkff.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_2|3.6MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_3|2.2MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_4|2.7MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 202.50.253.54
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_5|2.5MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 202.50.253.72
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_6|3.5MB/s
+  name: 🇮🇹IT_1|1.5MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
   server: 202.50.253.99
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_9|2.4MB/s
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  servername: hk.catxstar.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  tls: true
-  type: trojan
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK_1|2.8MB/s
-  network: ws
-  port: 666
-  server: 0:0:0:0:0:ffff:8d0b:9561
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 88888888-8888-8888-8888-888888888888
-  ws-opts:
-    headers: {}
-    path: /tg@rootface
-  xudp: true

@@ -362,35 +362,13 @@ proxies:
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #6'
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: promo.betust.net
-  skip-cert-verify: true
-  sni: promo.betust.net
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: '@OutlineReleasedKey #7'
+  name: '@OutlineReleasedKey #6'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
-  tls: false
-  type: hysteria2
-- alpn:
-  - h2
-  - http/1.1
-  - h3
-  client-fingerprint: chrome
-  name: 🇺🇸245999 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: uc2o7jf2x4v7ftp7
-  password: nugyyys07r3jmobg
-  port: 49279
-  server: dehs5rob.easyiran.org
-  sni: dehs5rob.easyiran.org
   tls: false
   type: hysteria2
 - name: '@confiig_hub #1'

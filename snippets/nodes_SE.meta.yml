@@ -1,25 +1,17 @@
 proxies:
-- alterId: '0'
-  cipher: auto
-  name: 🇸🇪SE_1|3.7MB/s
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇪SE_1|1.4MB/s
   network: tcp
-  port: '11371'
-  server: 151.247.88.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  port: '52014'
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 151.247.88.61
+  servername: cloudflare.com
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇸🇪SE_2|2.2MB/s
-  port: 1270
-  server: 151.247.88.53
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

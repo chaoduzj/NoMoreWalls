@@ -40,9 +40,3 @@ proxies:
   type: vless
   udp: true
   uuid: 2d526093-4fbf-41aa-9cdd-34713ac568f1
-- name: 🇭🇰HK_1|1.1MB/s
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks

@@ -120,23 +120,60 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_1|1022KB/s
+  name: 🇧🇪BE_1|1.1MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
-  server: 202.50.253.36
+  server: 188.191.111.39
   type: ss
   udp: true
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ajv
-  name: 🇪🇪EE_1|2.2MB/s
-  network: grpc
-  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
-  port: '443'
-  server: 31.77.138.59
+- cipher: aes-256-gcm
+  name: 🇩🇪DE_1|1.8MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: '19999'
+  server: 82.153.62.190
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_2|2.1MB/s
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: '20003'
+  server: sclass-c2.catcat321.com
   skip-cert-verify: false
-  sni: fl.global-cdn.org
+  sni: hk.catxstar.com
   type: trojan
+  udp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇳🇱NL_1|1.7MB/s
+  network: tcp
+  port: '11371'
+  server: 82.23.165.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇺🇸US_1|1.3MB/s
+  network: raw
+  port: '1270'
+  server: 173.232.182.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: aes-256-gcm
+  name: 🇪🇸ES_1|1012KB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.63
+  skip-cert-verify: true
+  tls: false
+  type: ss
   udp: true

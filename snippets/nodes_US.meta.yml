@@ -155,3 +155,23 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- alterId: '0'
+  cipher: auto
+  name: 🇺🇸US_1|1.3MB/s
+  network: raw
+  port: '1270'
+  server: 173.232.182.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true

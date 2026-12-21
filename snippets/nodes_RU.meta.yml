@@ -1,1 +1,37 @@
-proxies: []
+proxies:
+- name: 'A - 🇷🇺 RU 01 TG: @nodpai'
+  network: ws
+  port: 8880
+  server: 45.67.215.30
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime48.workers.dev
+    path: /
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: 🇷🇺RU_1|1.0MB/s
+  network: xhttp
+  port: 443
+  server: 82.147.74.6
+  servername: cdn-3.musicboss.eu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
+  xhttp-opts:
+    host: cdn-3.musicboss.eu
+    mode: packet-up
+    path: /api/media/8f2945f2e3ff
+    sc-max-each-post-bytes: 8193
+    uplink-data-key: x-edge-data
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 100-1000
+    x-padding-header: X-Cache
+    x-padding-key: _dc
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: queryInHeader

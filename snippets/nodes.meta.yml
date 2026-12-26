@@ -172,14 +172,6 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- name: 🇸🇬SG-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.251.208.165
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - name: 🚹100@v2ray_configs_pools
   password: AJ02ZEa6nTedX4HpVsdk
   port: 8444
@@ -211,26 +203,6 @@ proxies:
 - name: Telegram@vpnjey
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: VPNJEy
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: 'Telegram@vpnjey #1'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: VPNJEy
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: 'Telegram@vpnjey #2'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
   password: VpNJEy
   port: 36264
   server: 179.61.138.145
@@ -238,7 +210,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #3'
+- name: 'Telegram@vpnjey #1'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: VpNJEy
@@ -258,7 +230,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '@KAFING_2 #1'
+- name: '@KAFING_2 #2'
   obfs: salamander
   obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
   password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
@@ -268,38 +240,25 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: 🇺🇸251192 | ⚡️Telegram = t.me/S...
+- name: '@OutlineReleasedKey #4'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
-  server: 209.50.228.248
-  skip-cert-verify: false
-  sni: ma2.freeguard.org
+  server: 51.81.87.73
+  sni: rs6.freeguard.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #4'
+- name: '@OutlineReleasedKey #5'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: 50.7.38.243
   sni: promo.betust.net
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #5'
+- name: '@OutlineReleasedKey #6'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: '@V2rayNPVTConfig'
-  obfs: salamander
-  obfs-password: 6geq0safp8dq46zn
-  password: fyxh5a8xc6d1myq5
-  port: 34966
-  server: 135.126.121.90
-  skip-cert-verify: false
-  sni: www.cloudwave.solutions
   tls: false
   type: hysteria2
 - name: '@confiig_hub #1'
@@ -312,10 +271,30 @@ proxies:
   sni: hy2.aspidnet.xyz
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #4'
+- name: 'Telegram@vpnjey #2'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJEY
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #3'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vPNJEY
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #4'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vPNJEy
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -325,7 +304,7 @@ proxies:
 - name: 'Telegram@vpnjey #5'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNJEY
+  password: vPNJEy
   port: 5707
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
@@ -335,7 +314,7 @@ proxies:
 - name: 'Telegram@vpnjey #6'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNJEy
+  password: vPNJey
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -345,7 +324,7 @@ proxies:
 - name: 'Telegram@vpnjey #7'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNJEy
+  password: vPNJey
   port: 5707
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
@@ -355,7 +334,7 @@ proxies:
 - name: 'Telegram@vpnjey #8'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNJey
+  password: vPNjEy
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -365,7 +344,7 @@ proxies:
 - name: 'Telegram@vpnjey #9'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNJey
+  password: vPNjEy
   port: 5707
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
@@ -375,7 +354,7 @@ proxies:
 - name: 'Telegram@vpnjey #10'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNjEy
+  password: vpNJEY
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -385,7 +364,7 @@ proxies:
 - name: 'Telegram@vpnjey #11'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNjEy
+  password: vpNJEY
   port: 5707
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
@@ -395,7 +374,7 @@ proxies:
 - name: 'Telegram@vpnjey #12'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJEY
+  password: vpNJEy
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -405,7 +384,7 @@ proxies:
 - name: 'Telegram@vpnjey #13'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJEY
+  password: vpNJEy
   port: 5707
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
@@ -415,7 +394,7 @@ proxies:
 - name: 'Telegram@vpnjey #14'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJEy
+  password: vpNJey
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -425,7 +404,7 @@ proxies:
 - name: 'Telegram@vpnjey #15'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJEy
+  password: vpNJey
   port: 5707
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
@@ -435,7 +414,7 @@ proxies:
 - name: 'Telegram@vpnjey #16'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJey
+  password: vpnJEY
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -445,7 +424,7 @@ proxies:
 - name: 'Telegram@vpnjey #17'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJey
+  password: vpnJEY
   port: 5707
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
@@ -455,7 +434,7 @@ proxies:
 - name: 'Telegram@vpnjey #18'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpnJEY
+  password: vpnjEY
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -465,7 +444,7 @@ proxies:
 - name: 'Telegram@vpnjey #19'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpnJEY
+  password: vpnjEY
   port: 5707
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
@@ -578,8 +557,7 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: 台湾1|@ripaojiedian
-  network: tcp
+- name: 🇹🇼 台湾1|@ripaojiedian
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
   server: zhilegelian444.bpca2026.top
@@ -818,8 +796,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 美国5|@ripaojiedian
-  network: tcp
+- name: 🇺🇸 美国5|@ripaojiedian
   password: fa44af33-4a12-4967-838a-23cbf2c1b21f
   port: 22301
   server: 38.106.19.247
@@ -851,301 +828,6 @@ proxies:
   skip-cert-verify: true
   sni: www.lamer.com
   type: anytls
-  udp: true
-- client-fingerprint: chrome
-  flow: ''
-  name: 日本3|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: 'db1a5f5e'
-  server: 139.162.91.182
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 美国1|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
-    short-id: '5818adc3'
-  server: 172.233.129.172
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 美国|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: '4bf84b30'
-  server: 172.235.51.71
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 日本1|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: '9dde1fdb'
-  server: 45.76.100.165
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 日本2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: '0c0c806b'
-  server: 139.162.91.137
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 日本|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
-    short-id: 'b68f7194'
-  server: 45.63.127.213
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 美国2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: '0c2ca327'
-  server: 172.235.50.209
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 德国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: u2PdzKen_5-t9FgXTEMyNTWEEjbVYDeBsWCTJxrZjhs
-    short-id: '4258ff6011769b10'
-  server: 46.28.69.209
-  servername: www.ubuntu.com
-  tls: false
-  type: vless
-  uuid: f129b529-b45c-4c42-887f-9c311e157b5d
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 香港|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
-    short-id: 'fac2b6838ebd77f9'
-  server: 181.215.18.22
-  servername: www.ubuntu.com
-  tls: false
-  type: vless
-  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 香港2|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: 'c6b71ca78e0b8edf'
-  server: 191.223.39.187
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: fe5388d5-f4b3-4e61-a9fc-d30dcde1eff6
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 日本4|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: '8cba9f8699227340'
-  server: 107.148.1.49
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: 339189b1-fb91-471d-b868-04e26d5e6906
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 日本5|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: '6fe1b8edbe2e29e7'
-  server: 172.81.96.32
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 韩国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
-    short-id: 'f0b83ca39040cf62'
-  server: 89.19.49.175
-  servername: www.ubuntu.com
-  tls: false
-  type: vless
-  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 新加坡|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 1lHyOfeMQnJ6e6tq75lwxCeLH6TGvjWoMP4R8zlCcBI
-    short-id: '13f0524036c12fc7'
-  server: 38.127.216.82
-  servername: www.ubuntu.com
-  tls: false
-  type: vless
-  uuid: 89900e62-0bb3-410e-991f-73001837294c
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 新加坡2|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: 'd775f62d2182fd20'
-  server: 107.149.188.183
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 台湾|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
-    short-id: '5d8f27f6f68c50ed'
-  server: 130.94.36.68
-  servername: www.ubuntu.com
-  tls: false
-  type: vless
-  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 台湾2|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: '664f6c2dcbea3b3d'
-  server: 104.192.82.94
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: 8313ab67-115b-4256-8fd4-211af22466e0
-- alterId: 0
-  cipher: auto
-  name: 美国4|@ripaojiedian
-  network: tcp
-  port: '11371'
-  server: 188.208.49.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 美国3|@ripaojiedian
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 188.208.49.18
-  type: ss
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 美国6|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
-    short-id: '757dc37bbfc27a79'
-  server: 137.175.6.36
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: b21ad2f4-9e4e-4258-80de-5c862cd612c5
-- name: 🇯🇵JP_1|4.7MB/s
-  port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
-  tls: true
-  type: http
-- client-fingerprint: chrome
-  name: JP_speednode_0047
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  servername: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  tls: true
-  type: trojan
   udp: true
 - name: CA_speednode_0001
   port: 443
@@ -1309,6 +991,13 @@ proxies:
   server: sclass-c2.catcat321.com
   skip-cert-verify: false
   sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: JP_speednode_0047
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   type: trojan
   udp: true
 - name: NL_speednode_0048

@@ -135,111 +135,18 @@ proxies:
   type: vless
   udp: true
   uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
-- client-fingerprint: chrome
-  flow: ''
-  name: 日本3|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: '!!str db1a5f5e'
-  server: 139.162.91.182
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 日本1|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: '!!str 9dde1fdb'
-  server: 45.76.100.165
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 日本2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: '!!str 0c0c806b'
-  server: 139.162.91.137
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 日本|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
-    short-id: '!!str b68f7194'
-  server: 45.63.127.213
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 日本4|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: '!!str 8cba9f8699227340'
-  server: 107.148.1.49
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: 339189b1-fb91-471d-b868-04e26d5e6906
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 日本5|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: '!!str 6fe1b8edbe2e29e7'
-  server: 172.81.96.32
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
-- name: 🇯🇵JP_1|4.7MB/s
-  port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
-  tls: true
-  type: http
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
   skip-cert-verify: false
   sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: JP_speednode_0047
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   type: trojan
   udp: true

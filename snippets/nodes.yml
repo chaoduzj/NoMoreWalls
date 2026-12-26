@@ -89,8 +89,7 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: 台湾1|@ripaojiedian
-  network: tcp
+- name: 🇹🇼 台湾1|@ripaojiedian
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
   server: zhilegelian444.bpca2026.top
@@ -127,40 +126,12 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 美国5|@ripaojiedian
-  network: tcp
+- name: 🇺🇸 美国5|@ripaojiedian
   password: fa44af33-4a12-4967-838a-23cbf2c1b21f
   port: 22301
   server: 38.106.19.247
   skip-cert-verify: true
   sni: qwec35.sadmartini.com
-  type: trojan
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 美国4|@ripaojiedian
-  network: tcp
-  port: '11371'
-  server: 188.208.49.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 美国3|@ripaojiedian
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 188.208.49.18
-  type: ss
-- client-fingerprint: chrome
-  name: JP_speednode_0047
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  servername: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  tls: true
   type: trojan
   udp: true
 - name: JP_speednode_0046
@@ -169,5 +140,12 @@ proxies:
   server: sclass-c2.catcat321.com
   skip-cert-verify: false
   sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: JP_speednode_0047
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   type: trojan
   udp: true

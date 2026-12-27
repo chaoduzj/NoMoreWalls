@@ -49,6 +49,61 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 新加坡|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 1lHyOfeMQnJ6e6tq75lwxCeLH6TGvjWoMP4R8zlCcBI
+    short-id: '!!str 13f0524036c12fc7'
+  server: 38.127.216.82
+  servername: www.ubuntu.com
+  tls: false
+  type: vless
+  uuid: 89900e62-0bb3-410e-991f-73001837294c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 新加坡2|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: '!!str d775f62d2182fd20'
+  server: 107.149.188.183
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇬SG_1|1012KB/s
+  network: tcp
+  port: '2105'
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: '!!str c6c33208'
+  server: b6g339s9e.szf-797q4z0thq1j-node.552213.xyz
+  servername: makona.is
+  tls: true
+  type: vless
+  udp: true
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  xudp: true
+- name: SG_speednode_0149
+  port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0138
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -140,13 +195,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0138
-  port: 443
-  server: 154.26.138.236
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG_speednode_0139
   port: 443
   server: 154.26.138.186
@@ -206,13 +254,6 @@ proxies:
 - name: SG_speednode_0147
   port: 443
   server: 154.26.138.249
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0149
-  port: 443
-  server: 154.26.138.216
   skip-cert-verify: true
   tls: true
   type: http

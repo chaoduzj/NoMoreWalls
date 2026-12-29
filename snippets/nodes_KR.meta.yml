@@ -1,7 +1,15 @@
 proxies:
+- name: 🇰🇷KR-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 3.38.97.5
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_2|1.0MB/s
+  name: 韩国|@ripaojiedian
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev

@@ -1,1 +1,10 @@
-proxies: []
+proxies:
+- name: 🇪🇪253746 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: 8be36a5c88bb383fc519239c2bb92bba
+  password: ae35dcfe-cc95-4f17-bcf6-e402a36fc3af
+  port: 8443
+  server: 79.98.37.253
+  sni: vpn-rating.space
+  tls: false
+  type: hysteria2

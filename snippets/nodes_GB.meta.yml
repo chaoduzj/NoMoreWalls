@@ -1,4 +1,20 @@
 proxies:
+- name: 🇬🇧253838 | ⚡️Telegram = t.me/S...
+  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
+  port: 8443
+  server: 205.237.109.162
+  skip-cert-verify: true
+  sni: hopp-netherland-new.dynuddns.net
+  tls: false
+  type: hysteria2
+- name: 🇬🇧253839 | ⚡️Telegram = t.me/S...
+  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
+  port: 8443
+  server: 205.237.109.163
+  skip-cert-verify: true
+  sni: hopp-netherland-new.dynuddns.net
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 英国|@ripaojiedian
@@ -12,6 +28,29 @@ proxies:
   type: vless
   udp: true
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
+- client-fingerprint: chrome
+  name: 🇬🇧GB_1|1.6MB/s
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: iHlhiQGOU5cXMAxd8badvK5jnZZB5HXR8niG2pQc5mc
+    short-id: '!!str f441b1afebbdf5bc'
+  server: 109.107.190.45
+  servername: cloudflarestatus.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 44b8fb29-a671-4662-194b-ff0f50865c83
+  xhttp-opts:
+    host: cloudflarestatus.com
+    path: /data/import
+- name: SE_speednode_0124
+  port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: GB_speednode_0028
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000

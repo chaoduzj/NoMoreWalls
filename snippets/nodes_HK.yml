@@ -5,3 +5,4 @@ proxies:
   port: 30341
   server: 34.150.88.71
   type: ss
+  udp: true

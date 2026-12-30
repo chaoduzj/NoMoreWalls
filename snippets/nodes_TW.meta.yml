@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 台湾|@ripaojiedian
+  name: 🇹🇼 台湾|@ripaojiedian
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -25,15 +25,16 @@ proxies:
     headers:
       Host: zhilegelian444.bpca2026.top
     path: /images
-- name: 台湾2|@ripaojiedian
-  network: ws
-  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 台湾|@ripaojiedian
+  network: tcp
   port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: zhilegelian444.bpca2026.top
-    path: '%2Fimages'
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: '!!str 664f6c2dcbea3b3d'
+  server: 104.192.82.52
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: f7a7f0a5-b321-4572-9e76-12d733d294fc

@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 新加坡|@ripaojiedian
+  name: 🇸🇬 新加坡|@ripaojiedian
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -14,7 +14,7 @@ proxies:
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 新加坡2|@ripaojiedian
+  name: 🇸🇬 新加坡2|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -24,7 +24,7 @@ proxies:
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
   uuid: ecf94f91-d273-44d6-aa61-b57b67668141
@@ -43,32 +43,25 @@ proxies:
       Host: 129.150.32.12
     path: /
     v2ray-http-upgrade: false
-- flow: ''
-  name: 新加坡3|@ripaojiedian
-  network: ws
-  port: 20499
-  server: 129.150.32.12
+- cipher: chacha20-ietf-poly1305
+  name: 新加坡|@ripaojiedian
+  password: '!!str 428873705822'
+  port: 30341
+  server: 172.104.52.204
+  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 新加坡2|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: '!!str d775f62d2182fd20'
+  server: 107.149.188.208
+  servername: www.17173.com
   tls: false
   type: vless
-  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
-  ws-opts:
-    headers:
-      Host: 129.150.32.12
-    path: '%2F'
-- name: SG_speednode_0129
-  port: 443
-  server: 185.250.38.135
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0137
-  port: 443
-  server: 154.26.139.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
+  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -93,6 +86,13 @@ proxies:
 - name: SG_speednode_0128
   port: 443
   server: 154.26.138.241
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0129
+  port: 443
+  server: 185.250.38.135
   skip-cert-verify: true
   tls: true
   type: http
@@ -142,6 +142,13 @@ proxies:
 - name: SG_speednode_0136
   port: 443
   server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0137
+  port: 443
+  server: 154.26.139.7
   skip-cert-verify: true
   tls: true
   type: http

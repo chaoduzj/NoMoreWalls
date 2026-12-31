@@ -1,14 +1,7 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 新加坡|@ripaojiedian
-  password: '!!str 428873705822'
-  port: 30341
-  server: 172.104.52.204
-  type: ss
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 新加坡2|@ripaojiedian
+  name: 新加坡|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -21,17 +14,10 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
-- name: SG_speednode_0126
+  uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
+- name: SG_speednode_0136
   port: 443
-  server: 154.26.139.29
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0134
-  port: 443
-  server: 154.26.138.253
+  server: 154.26.139.14
   skip-cert-verify: true
   tls: true
   type: http
@@ -39,6 +25,13 @@ proxies:
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0126
+  port: 443
+  server: 154.26.139.29
   skip-cert-verify: true
   tls: true
   type: http
@@ -92,16 +85,16 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0135
+- name: SG_speednode_0134
   port: 443
-  server: 154.26.138.244
+  server: 154.26.138.253
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0136
+- name: SG_speednode_0135
   port: 443
-  server: 154.26.139.14
+  server: 154.26.138.244
   skip-cert-verify: true
   tls: true
   type: http

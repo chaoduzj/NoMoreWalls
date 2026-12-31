@@ -1,21 +1,12 @@
 proxies:
-- name: 🇨🇦CA_1|2.8MB/s
-  port: 443
-  server: 181.215.52.11
+- name: 🇨🇦CA_1|1.4MB/s|P002-260618
+  port: 9443
+  server: 181.215.52.6
   skip-cert-verify: true
+  sub_tag: P002-260618
   tls: true
   type: http
-- name: 🇨🇦CA_2|2.3MB/s
-  obfs: salamander
-  obfs-password: KCxd7iT2uwrrWvLM
-  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
-  port: 8444
-  server: 66.70.179.198
-  servername: vpn.local
-  skip-cert-verify: true
-  sni: vpn.local
-  tls: true
-  type: hysteria2
+  udp: true
   x-toolall-mihomo: true
 - name: CA_speednode_0001
   port: 443

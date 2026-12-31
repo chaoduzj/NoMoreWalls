@@ -1,17 +1,1 @@
-proxies:
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇪🇪EE_1|2.3MB/s
-  network: xhttp
-  port: 8443
-  server: 31.77.30.239
-  servername: ee1.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
+proxies: []

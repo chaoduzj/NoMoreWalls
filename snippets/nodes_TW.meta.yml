@@ -1,10 +1,9 @@
 proxies:
-- name: 🇹🇼TW_2|1.4MB/s
+- name: 🇹🇼TW_1|1.8MB/s
   password: exaxgqkKkd0TAMrCxeonWg==
-  port: '1443'
+  port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
-  sni: twmoon1-cdn-route.couldflare-cdn.com
   tls: true
   type: http
+  udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=

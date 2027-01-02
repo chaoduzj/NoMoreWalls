@@ -221,3 +221,18 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_1|2.0MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: QMcP5Hzu_two9Hs4gfozn0uB-JugKQnEyrJ_iQD1GFU
+    short-id: '!!str e66de2a1721ef7a5'
+  server: 54.150.156.5
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: bcb0dae5-c1b5-4b81-b703-71ea3566ba9e
+  xudp: true
